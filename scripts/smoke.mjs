@@ -147,7 +147,7 @@ const dispose = apply({
 const comfyuiGenerate = registered.get("comfyui_generate");
 check("apply() registered comfyui_generate", comfyuiGenerate !== undefined);
 
-const OUT_DIR = "E:/agent project/dsh-comfyui-image/.smoke-out";
+const OUT_DIR = "E:/deepseek-harness/dsh-comfyui-image/.smoke-out";
 for (const [kindId, prompt] of [
   ["z-image-turbo", "a small green plant in a terracotta pot, soft window light, detailed photograph"],
   ["qwen-image-2.1", 'a minimalist poster reading "DEEP DIVE" in bold sans-serif capitals, screen-print texture'],

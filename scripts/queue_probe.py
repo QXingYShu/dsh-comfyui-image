@@ -7,7 +7,7 @@ import sys
 import urllib.error
 import urllib.request
 
-sys.path.insert(0, r"E:\agent project\dsh-comfyui-image\scripts")
+sys.path.insert(0, r"E:\deepseek-harness\dsh-comfyui-image\scripts")
 from comfy_client import render  # noqa: E402
 
 
